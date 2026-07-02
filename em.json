@@ -1,7 +1,7 @@
 {
-  "status": true,
-  "title": "📢 অনলাইন নোটিশ",
-  "message": "অ্যাপটি ব্যবহার চালিয়ে যেতে নিচের 'OK' বাটনে চাপুন। প্রয়োজনে 'Contact' বাটনে চাপ দিয়ে আমাদের সাথে যোগাযোগ করতে পারেন।",
-  "ok_link": "https://google.com",
-  "contact_link": "https://t.me/username"
+  "show_dialog": true,
+  "title": "গুরুত্বপূর্ণ নোটিশ",
+  "message": "এখানে তোমার বিস্তারিত নোটিশ বা মেসেজ থাকবে।",
+  "ok_url": "https://your-ok-link.com",
+  "contact_url": "https://youtube.com"
 }
